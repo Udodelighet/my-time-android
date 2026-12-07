@@ -1,0 +1,7 @@
+<resources>
+    <style name="WidgetLabel">
+        <item name="android:shadowColor">#C0192B3D</item>
+        <item name="android:shadowRadius">2.0</item>
+        <item name="android:shadowDy">1.0</item>
+    </style>
+</resources>

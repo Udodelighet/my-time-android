@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Моё время</string>
+    <string name="compact_name">Сегодня</string>
+    <string name="compact_description">Экранное время за сегодня</string>
+    <string name="detailed_description">Экранное время и категории за сегодня</string>
+    <string name="widget_empty">Нет данных</string>
+</resources>
